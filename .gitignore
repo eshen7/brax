@@ -60,3 +60,6 @@ sysinfo.txt
 *.unitypackage
 
 UnitySDK.log
+
+CLAUDE.md
+exports/
